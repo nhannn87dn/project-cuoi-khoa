@@ -1,0 +1,12 @@
+- / trang chủ
+- /customer --> Khách hàng đăng nhập
+- /customer/register --> Khách hàng đăng ký
+- /customer/booking --> Khách hàng đặt phòng
+- /customer/booking-history --> Lịch sử đặt phòng của khách hàng
+- /customer/profile --> Thông tin cá nhân của khách hàng
+- /admin --> Quản trị viên đăng nhập
+- /admin/login --> Quản trị viên đăng nhập
+- /admin/dashboard --> Trang dashboard của quản trị viên
+- /admin/customers --> Quản lý khách hàng
+- /admin/rooms --> Quản lý phòng
+- /admin/bookings --> Quản lý đặt phòng
